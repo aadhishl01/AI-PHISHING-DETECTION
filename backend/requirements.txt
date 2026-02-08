@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pydantic
+firebase-admin
+scikit-learn
+pandas
+numpy
+python-multipart
+requests
+beautifulsoup4
+xgboost
+transformers
+torch
+pytest
+httpx

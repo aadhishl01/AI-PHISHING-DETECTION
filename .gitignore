@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+venv/
+.venv/
+env/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+
+# Large Files / ML Artifacts
+*.pkl
+*.h5
+*.model
+*.csv
+datasets/
+ml_models/
+ml_engine/datasets/
+
+# OS
+.DS_Store
+Thumbs.db

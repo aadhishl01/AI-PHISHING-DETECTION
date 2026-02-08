@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            width: 300px;
+            font-family: sans-serif;
+            padding: 10px;
+        }
+
+        h1 {
+            font-size: 18px;
+            margin-top: 0;
+        }
+
+        #status {
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .safe {
+            background-color: #d4edda;
+            color: #155724;
+        }
+
+        .phishing {
+            background-color: #f8d7da;
+            color: #721c24;
+        }
+
+        .unknown {
+            background-color: #e2e3e5;
+            color: #383d41;
+        }
+
+        button {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>AI Phishing Detector</h1>
+    <div id="status" class="unknown">Checking...</div>
+    <p id="details"></p>
+    <button id="rescan">Rescan Page</button>
+    <script src="popup.js"></script>
+</body>
+
+</html>
